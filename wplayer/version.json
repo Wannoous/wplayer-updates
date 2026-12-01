@@ -1,8 +1,8 @@
 {
-  "versionCode": 20,
-  "versionName": "1.9",
-  "notes": "أسماء لقطات الشاشة باسم الفيديو ووقت اللقطة، ومجلد W Player، وحذف بند عن التطبيق",
-  "url": "https://github.com/Wannoous/wplayer-updates/raw/main/wplayer/W-Player.1.9.apk",
-  "sha256": "3fe320f742a0ed4b4f76f0049be3e15758ca3885607a255cb8b2156e5faa4e84",
-  "size": 12972774
+  "versionCode": 21,
+  "versionName": "2.0",
+  "notes": "معاينة المشهد عند سحب شريط التقدم، ومؤقت النوم بتخفيض الصوت تدريجيًا",
+  "url": "https://github.com/Wannoous/wplayer-updates/raw/main/wplayer/W-Player.2.0.apk",
+  "sha256": "e7f7ca43b8fcd278ab7596236c02e69e712122a2753ca002cd5386b2885111ee",
+  "size": 12980574
 }
