@@ -1,8 +1,8 @@
 {
-  "versionCode": 19,
-  "versionName": "1.8",
-  "notes": "تسريع تبويب العناصر المخفية من الجهاز مع عرض النتائج أولًا بأول",
-  "url": "https://github.com/Wannoous/wplayer-updates/raw/main/wplayer/W-Player.1.8.apk",
-  "sha256": "38f88e12bd51fa28a4e04ec2993cfaca7302dd1358e67912eec0bdbf13e98ca2",
-  "size": 12971134
+  "versionCode": 20,
+  "versionName": "1.9",
+  "notes": "أسماء لقطات الشاشة باسم الفيديو ووقت اللقطة، ومجلد W Player، وحذف بند عن التطبيق",
+  "url": "https://github.com/Wannoous/wplayer-updates/raw/main/wplayer/W-Player.1.9.apk",
+  "sha256": "3fe320f742a0ed4b4f76f0049be3e15758ca3885607a255cb8b2156e5faa4e84",
+  "size": 12972774
 }
