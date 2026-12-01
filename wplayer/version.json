@@ -1,8 +1,8 @@
 {
-  "versionCode": 18,
-  "versionName": "1.7",
-  "notes": "تحسين سرعة العناصر المخفية، ترتيب جديد للإعدادات، وتحسينات صفحة التحديثات",
-  "url": "https://github.com/Wannoous/wplayer-updates/raw/main/wplayer/W-Player.1.7.apk",
-  "sha256": "76bebd006aa3fced4667c51522f4fa1e2d5787ca593e756ebb434ea0796b2aaf",
-  "size": 12964482
+  "versionCode": 19,
+  "versionName": "1.8",
+  "notes": "تسريع تبويب العناصر المخفية من الجهاز مع عرض النتائج أولًا بأول",
+  "url": "https://github.com/Wannoous/wplayer-updates/raw/main/wplayer/W-Player.1.8.apk",
+  "sha256": "38f88e12bd51fa28a4e04ec2993cfaca7302dd1358e67912eec0bdbf13e98ca2",
+  "size": 12971134
 }
