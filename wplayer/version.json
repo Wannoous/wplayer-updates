@@ -1,8 +1,8 @@
 {
-  "versionCode": 21,
-  "versionName": "2.0",
-  "notes": "معاينة المشهد عند سحب شريط التقدم، ومؤقت النوم بتخفيض الصوت تدريجيًا",
-  "url": "https://github.com/Wannoous/wplayer-updates/raw/main/wplayer/W-Player.2.0.apk",
-  "sha256": "e7f7ca43b8fcd278ab7596236c02e69e712122a2753ca002cd5386b2885111ee",
-  "size": 12980574
+  "versionCode": 22,
+  "versionName": "2.1",
+  "notes": "إصلاح إغلاق التطبيق عند سحب شريط التقدم، وخيار إظهار أزرار الجهاز مع لمس الشاشة، وفرز منفصل للمجلدات والفيديوهات",
+  "url": "https://github.com/Wannoous/wplayer-updates/raw/main/wplayer/W-Player.2.1.apk",
+  "sha256": "d3fd43059b12540081f18e03000ab81ed3f20b30826fccffddb8d09fa5f0a866",
+  "size": 13001602
 }
