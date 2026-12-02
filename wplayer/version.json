@@ -1,8 +1,8 @@
 {
-  "versionCode": 23,
-  "versionName": "1.2",
-  "notes": "إصلاح شريحة إظهار امتداد الملف، وإيقاف الفيديو تلقائيًا عند فتح شريط الإشعارات، وإظهار أزرار الجهاز فقط عند لمس الشاشة، وإزالة معاينة المشهد ومؤشر التخزين المؤقت وخيار السطوع اليدوي",
-  "url": "https://github.com/Wannoous/wplayer-updates/raw/main/wplayer/W-Player.1.2.apk",
-  "sha256": "ec543484603d09376835ae5e08cff560e4f5d7419f37fe88c1f352fabb996fe9",
-  "size": 12995418
+  "versionCode": 24,
+  "versionName": "1.3",
+  "notes": "تحسين التمرير بالضغط المطوّل: عرض الوقت الحالي ومجموع المسافة بين قوسين أثناء التمرير، ومنع القفزات أثناء التخزين المؤقت",
+  "url": "https://github.com/Wannoous/wplayer-updates/raw/main/wplayer/W-Player.1.3.apk",
+  "sha256": "2b1c35543a23ce8624e9fb9e9af2c546ff94ee6167db915ffb4ec439c98c3e8d",
+  "size": 12999814
 }
