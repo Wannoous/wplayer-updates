@@ -1,8 +1,8 @@
 {
-  "versionCode": 25,
-  "versionName": "1.4",
-  "notes": "إصلاح إيقاف الفيديو عند سحب شريط الإشعارات على الأجهزة الحقيقية، وتحسينات على التراكب وشريط التقدّم",
-  "url": "https://github.com/Wannoous/wplayer-updates/raw/main/wplayer/W-Player.1.4.apk",
-  "sha256": "56b378aedd0bf5f1a8ad1c7e3231dabdf44581112c83b4f920421285edfdacc1",
-  "size": 13001538
+  "versionCode": 26,
+  "versionName": "1.5",
+  "notes": "إصلاح إيقاف الفيديو عند سحب شريط الإشعارات على الأجهزة الحقيقية: الإيقاف الآن يعتمد على فقدان تركيز النافذة مباشرة، مع استئناف تلقائي عند العودة",
+  "url": "https://github.com/Wannoous/wplayer-updates/raw/main/wplayer/W-Player.1.5.apk",
+  "sha256": "856eddc2097146fb8ba5d81da660542edf9b000880587cabbb96c11eab21737f",
+  "size": 12999278
 }
