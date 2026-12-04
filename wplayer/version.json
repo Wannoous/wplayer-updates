@@ -1,8 +1,8 @@
 {
   "versionCode": 28,
-  "versionName": "1.6",
-  "notes": "لوحات المشغل في الوضع الطولي بطاقة بطول منطقة الفيديو، وسهم الاختصارات يفرد كل الاختصارات في صف واحد، وإصلاح التنقل داخل شاشة النقل",
-  "url": "https://github.com/Wannoous/wplayer-updates/raw/main/wplayer/W-Player.1.6.apk",
-  "sha256": "8c0d21fa8ca091e3bcda2fab6557785805f4f9d43ae7a1e23e3f2dcea4879b3d",
-  "size": 13007382
+  "versionName": "1.5",
+  "notes": "أزرار التحكم السفلية أكبر ومتباعدة بالتساوي في الوضع الطولي، وسهم الاختصارات يفرد كل الاختصارات في صف واحد، ولوحات المشغل بطاقة بطول منطقة الفيديو، وفحص التحديث أوضح",
+  "url": "https://github.com/Wannoous/wplayer-updates/raw/main/wplayer/W-Player.1.5.apk",
+  "sha256": "391ffd885cc762ccdad8ab47a4440d92ce45494c5f54427abcd37048180646e0",
+  "size": 13009406
 }
