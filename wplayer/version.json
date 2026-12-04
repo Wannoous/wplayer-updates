@@ -1,8 +1,8 @@
 {
-  "versionCode": 26,
-  "versionName": "1.5",
-  "notes": "إصلاح إيقاف الفيديو عند سحب شريط الإشعارات على الأجهزة الحقيقية: الإيقاف الآن يعتمد على فقدان تركيز النافذة مباشرة، مع استئناف تلقائي عند العودة",
-  "url": "https://github.com/Wannoous/wplayer-updates/raw/main/wplayer/W-Player.1.5.apk",
-  "sha256": "856eddc2097146fb8ba5d81da660542edf9b000880587cabbb96c11eab21737f",
-  "size": 12999278
+  "versionCode": 28,
+  "versionName": "1.6",
+  "notes": "لوحات المشغل في الوضع الطولي بطاقة بطول منطقة الفيديو، وسهم الاختصارات يفرد كل الاختصارات في صف واحد، وإصلاح التنقل داخل شاشة النقل",
+  "url": "https://github.com/Wannoous/wplayer-updates/raw/main/wplayer/W-Player.1.6.apk",
+  "sha256": "8c0d21fa8ca091e3bcda2fab6557785805f4f9d43ae7a1e23e3f2dcea4879b3d",
+  "size": 13007382
 }
