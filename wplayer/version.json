@@ -1,8 +1,8 @@
 {
-  "versionCode": 33,
-  "versionName": "2.0",
-  "notes": "تحديث 2.0: إضافة «مشاهدة معًا» لمزامنة التشغيل والإيقاف والتقديم والسرعة مع صديق عبر كود غرفة.",
-  "url": "https://github.com/Wannoous/wplayer-updates/raw/main/wplayer/W-Player.2.0.apk",
-  "sha256": "09fdd020f352f369403443ccf5055b73f443566317f21239ede38ba6143507a2",
-  "size": 13324755
+  "versionCode": 34,
+  "versionName": "2.1",
+  "notes": "مشاهدة معًا: الأوامر بتتحفظ وتتبعت لما الاتصال يرجع، الداخل الجديد يستلم الموضع فورًا، سيرفر ثالث احتياطي، عدّاد محاولات الاتصال، زر العودة لآخر غرفة، خانة الكود بتقبل اللصق والمسح المتسلسل، شيت الغرفة في العرضي، والغرفة بتفضل مفتوحة بعد نهاية الفيديو",
+  "url": "https://github.com/Wannoous/wplayer-updates/raw/main/wplayer/W-Player.2.1.apk",
+  "sha256": "bb969fde87c49c7ed33dabbda7fe786abd630af3ac7c8a5e0089f0a88d389289",
+  "size": 13331407
 }
