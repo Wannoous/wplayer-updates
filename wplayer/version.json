@@ -1,8 +1,8 @@
 {
-  "versionCode": 29,
-  "versionName": "1.6",
-  "notes": "هذا هو البناء نفسه بترقيم أعلى حتى يصل التحديث داخل التطبيق: أزرار التحكم السفلية أوسع وزر التشغيل في منتصف الشاشة، ومقابض الترتيب تحتاج ضغطًا مطوّلًا قبل السحب، وروابط بديلة لتحديث الإصدار",
-  "url": "https://github.com/Wannoous/wplayer-updates/raw/main/wplayer/W-Player.1.6.apk",
-  "sha256": "97b8fc6f8f426383464a94493040b51566b0fa3ea80c03ec9ec0ed82f96c021d",
-  "size": 13011122
+  "versionCode": 30,
+  "versionName": "1.7",
+  "notes": "تحديث: لوحات أوسع في الوضع الطولي، أزرار تحكم أكبر، اسم الفيديو الطويل يتحرك في قائمة التشغيل، قائمة المزيد تنتهي عند آخر صف، وإشارات مرجعية في شريط الاختصارات",
+  "url": "https://github.com/Wannoous/wplayer-updates/raw/main/wplayer/W-Player.1.7.apk",
+  "sha256": "a8f4e98279c6bed9b6f4067a18d1ca34523fef571964e0b429a9e45cb8d35ed9",
+  "size": 13052414
 }
