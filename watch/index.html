@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>مشاهدة معًا · W Player</title>
+<style>
+  :root { --bg:#0b0d10; --card:#16181d; --fg:#f2f4f7; --sub:#a8afb8; --acc:#3b82f6; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg);
+         font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;
+         display:flex; min-height:100vh; align-items:center; justify-content:center; padding:20px; }
+  .card { width:100%; max-width:420px; background:var(--card); border-radius:22px; padding:24px; text-align:center; }
+  h1 { font-size:20px; margin:0 0 6px; font-weight:600; }
+  p { color:var(--sub); font-size:14px; line-height:1.7; margin:8px 0; }
+  .code { font-size:40px; letter-spacing:.14em; color:var(--acc); margin:18px 0 6px; font-weight:700; }
+  button, .btn { display:block; width:100%; border:0; border-radius:14px; padding:14px;
+                 font-size:15px; font-family:inherit; margin:8px 0; cursor:pointer;
+                 background:#23262e; color:var(--fg); text-decoration:none; }
+  .primary { background:var(--acc); color:#fff; }
+  .err { color:#ff6b6b; font-size:15px; }
+  .small { font-size:12px; color:var(--sub); margin-top:14px; }
+  hr { border:0; border-top:1px solid #262a32; margin:18px 0; }
+</style>
+</head>
+<body>
+<div class="card">
+  <h1>مشاهدة معًا · W Player</h1>
+  <div id="bad" class="err" style="display:none">الرابط غير صحيح</div>
+  <div id="good" style="display:none">
+    <p>أرسل هذا الكود لمن تريد المشاهدة معه، أو استخدمه للانضمام من داخل التطبيق.</p>
+    <div class="code" id="code">—</div>
+    <button class="primary" id="copy">نسخ الكود</button>
+    <a class="btn" id="open" href="#">فتح في W Player</a>
+    <hr>
+    <p><strong>ليس لديك التطبيق؟</strong></p>
+    <a class="btn" id="dl" href="https://github.com/Wannoous/wplayer-updates">تنزيل W Player</a>
+    <div class="small">بعد التثبيت افتح هذا الرابط مرة أخرى أو اكتب الكود داخل التطبيق.</div>
+  </div>
+  <div id="noandroid" class="small" style="display:none">يعمل هذا الرابط على أندرويد فقط.</div>
+</div>
+<script>
+(function () {
+  var ALPHABET = "ABCDEFGHJKMNPQRSTUVWXYZ23456789";
+  var raw = (location.hash || "").replace(/^#/, "");
+  var code = raw.toUpperCase().replace(/[-\s]/g, "");
+  function valid(c) {
+    if (c.length !== 6) return false;
+    for (var i = 0; i < c.length; i++) if (ALPHABET.indexOf(c[i]) < 0) return false;
+    return true;
+  }
+  if (!valid(code)) {
+    document.getElementById("bad").style.display = "block";
+    return;
+  }
+  var pretty = code.slice(0, 3) + "-" + code.slice(3);
+  document.getElementById("good").style.display = "block";
+  document.getElementById("code").textContent = pretty;
+
+  document.getElementById("copy").addEventListener("click", function () {
+    var b = this;
+    function done() { b.textContent = "تم النسخ"; setTimeout(function () { b.textContent = "نسخ الكود"; }, 1500); }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(pretty).then(done, done);
+    } else {
+      var t = document.createElement("textarea");
+      t.value = pretty; document.body.appendChild(t); t.select();
+      try { document.execCommand("copy"); } catch (e) {}
+      document.body.removeChild(t); done();
+    }
+  });
+
+  var fallback = encodeURIComponent(location.href);
+  var intentUrl = "intent://watch/" + code + "#Intent;scheme=wplayer;package=com.Wannoous.wplayer;S.browser_fallback_url=" + fallback + ";end";
+  var open = document.getElementById("open");
+  open.setAttribute("href", intentUrl);
+
+  var isAndroid = /Android/i.test(navigator.userAgent);
+  if (isAndroid) {
+    setTimeout(function () { location.href = intentUrl; }, 400);
+  } else {
+    document.getElementById("noandroid").style.display = "block";
+    open.style.display = "none";
+  }
+
+  fetch("https://raw.githubusercontent.com/Wannoous/wplayer-updates/main/wplayer/version.json", { cache: "no-store" })
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (j) {
+      if (j && j.url) document.getElementById("dl").setAttribute("href", j.url);
+    })
+    .catch(function () {});
+})();
+</script>
+</body>
+</html>
