@@ -1,8 +1,8 @@
 {
-  "versionCode": 32,
-  "versionName": "1.9",
-  "notes": "تحديث: حجم أزرار التحكم والمسافة بينها يُحفظان منفصلين للوضع الطولي وللوضع العرضي، ولكل وضع قيمته في السلايدرز، مع كل تحسينات 1.8",
-  "url": "https://github.com/Wannoous/wplayer-updates/raw/main/wplayer/W-Player.1.9.apk",
-  "sha256": "5fec3e01465980beb662976446cbe67e23d1bc40d9b6fa59687acbcf15ea5071",
-  "size": 13055286
+  "versionCode": 33,
+  "versionName": "2.0",
+  "notes": "تحديث 2.0: إضافة «مشاهدة معًا» لمزامنة التشغيل والإيقاف والتقديم والسرعة مع صديق عبر كود غرفة.",
+  "url": "https://github.com/Wannoous/wplayer-updates/raw/main/wplayer/W-Player.2.0.apk",
+  "sha256": "09fdd020f352f369403443ccf5055b73f443566317f21239ede38ba6143507a2",
+  "size": 13324755
 }
