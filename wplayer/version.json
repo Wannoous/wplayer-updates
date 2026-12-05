@@ -1,8 +1,8 @@
 {
-  "versionCode": 31,
-  "versionName": "1.8",
-  "notes": "تحديث: لوحتا التشغيل والترجمة أوسع في الوضع الطولي، باقي اللوحات 60%، مسافات أوسع بين أزرار التحكم، زر التشغيل في منتصف الشاشة، زر الإشارة المرجعية بعد تشغيل عشوائي مع تسمية الإشارة، اسم الفيديو الطويل يتحرك مرة واحدة، وإصلاح سهم الرجوع 5 ثوان",
-  "url": "https://github.com/Wannoous/wplayer-updates/raw/main/wplayer/W-Player.1.8.apk",
-  "sha256": "be416cfb20d410d58d005de3a9fbe448a09835a5c23887d0c1ae55d4dff9e51e",
-  "size": 13054022
+  "versionCode": 32,
+  "versionName": "1.9",
+  "notes": "تحديث: حجم أزرار التحكم والمسافة بينها يُحفظان منفصلين للوضع الطولي وللوضع العرضي، ولكل وضع قيمته في السلايدرز، مع كل تحسينات 1.8",
+  "url": "https://github.com/Wannoous/wplayer-updates/raw/main/wplayer/W-Player.1.9.apk",
+  "sha256": "5fec3e01465980beb662976446cbe67e23d1bc40d9b6fa59687acbcf15ea5071",
+  "size": 13055286
 }
