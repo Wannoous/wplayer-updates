@@ -1,8 +1,8 @@
 {
-  "versionCode": 41,
-  "versionName": "2.8",
-  "notes": "نبض الحضور بقى مستقل ومبيقفش، حالة الغرفة بتتنشر من حالة المشغّل الفعلية، الكيبورد مبقاش يخفي خانة الكتابة، وشيت الغرفة بقى بطاقة صغيرة في النص",
-  "url": "https://github.com/Wannoous/wplayer-updates/raw/main/wplayer/W-Player.2.8.apk",
-  "sha256": "13d9afeee4bceed6c81f5bcec1f90390a0ba6d4ddd47231b905088de4071197f",
-  "size": 13167830
+  "versionCode": 42,
+  "versionName": "2.9",
+  "notes": "عنوان الدردشة وزر الإغلاق بقوا ثابتين فوق والرسائل بس هي اللي بتتحرك، وهوامش أمان لحواف الشاشة",
+  "url": "https://github.com/Wannoous/wplayer-updates/raw/main/wplayer/W-Player.2.9.apk",
+  "sha256": "ea9ff0af6b961f19cafce9cfbf046f7ff05bbc2f5d654de9dc6f6a8a89d2dd22",
+  "size": 13168046
 }
