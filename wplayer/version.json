@@ -1,8 +1,8 @@
 {
-  "versionCode": 40,
-  "versionName": "2.7",
-  "notes": "تحكم فوري من غير تأخير في الاستجابة، وقت الرسالة بنظام 12 ساعة، ألوان الدردشة من الموكاب، شيت الدردشة بارتفاع ثابت والكتابة مظبوطة، زر لصق للكود، علامات التسليم والقراءة في الدردشة، هوية ثابتة للجهاز فعدّاد المشاهدين بقى دقيق، واتصال الغرفة بيتعافى لوحده",
-  "url": "https://github.com/Wannoous/wplayer-updates/raw/main/wplayer/W-Player.2.7.apk",
-  "sha256": "2c0db3200ec7a5b63fd8aaa668ad87e985fcd1ec464f485932990d1b12d2649a",
-  "size": 13161190
+  "versionCode": 41,
+  "versionName": "2.8",
+  "notes": "نبض الحضور بقى مستقل ومبيقفش، حالة الغرفة بتتنشر من حالة المشغّل الفعلية، الكيبورد مبقاش يخفي خانة الكتابة، وشيت الغرفة بقى بطاقة صغيرة في النص",
+  "url": "https://github.com/Wannoous/wplayer-updates/raw/main/wplayer/W-Player.2.8.apk",
+  "sha256": "13d9afeee4bceed6c81f5bcec1f90390a0ba6d4ddd47231b905088de4071197f",
+  "size": 13167830
 }
