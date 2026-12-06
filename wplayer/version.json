@@ -1,8 +1,8 @@
 {
-  "versionCode": 37,
-  "versionName": "2.4",
-  "notes": "لصق كود الغرفة بقى كامل، تنبيه صوت أو اهتزاز لما حد يدخل الغرفة، إشعار لما الطرف التاني يفصل اتصاله ولما يرجع، إشعار إن الفيديو خلص عند الطرف التاني، دردشة الغرفة بتتحفظ وترجع، والغرفة بترجع من نفس الثانية بدل ما تبدأ من الأول",
-  "url": "https://github.com/Wannoous/wplayer-updates/raw/main/wplayer/W-Player.2.4.apk",
-  "sha256": "48bb36183d76e99ce8d16356cff3698a5d9807f36195666cd0eb6ed1b97be957",
-  "size": 13338907
+  "versionCode": 38,
+  "versionName": "2.5",
+  "notes": "شيت الغرفة مش هيفتح فوق الدردشة وهي مفتوحة، العدّاد ما بقاش يعدّ الطرف اللي خرج ولا الرسالة المحفوظة، الطرف اللي يعمل bye بيتشال من الحضور فورًا، ورد hello بقى للمرسالة الحية بس",
+  "url": "https://github.com/Wannoous/wplayer-updates/raw/main/wplayer/W-Player.2.5.apk",
+  "sha256": "773f8e5a77a6432442bf126e5b5a06228a229a39a04e7b15cadc294553bf2878",
+  "size": 13339347
 }
