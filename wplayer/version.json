@@ -1,8 +1,8 @@
 {
-  "versionCode": 42,
-  "versionName": "2.9",
-  "notes": "عنوان الدردشة وزر الإغلاق بقوا ثابتين فوق والرسائل بس هي اللي بتتحرك، وهوامش أمان لحواف الشاشة",
-  "url": "https://github.com/Wannoous/wplayer-updates/raw/main/wplayer/W-Player.2.9.apk",
-  "sha256": "ea9ff0af6b961f19cafce9cfbf046f7ff05bbc2f5d654de9dc6f6a8a89d2dd22",
-  "size": 13168046
+  "versionCode": 43,
+  "versionName": "2.9.1",
+  "notes": "إعادة بناء شاشة الدردشة: العنوان وحقل الكتابة ثابتين والرسائل وحدها بتتحرك",
+  "url": "https://github.com/Wannoous/wplayer-updates/raw/main/wplayer/W-Player.2.9.1.apk",
+  "sha256": "0e5c58b7ed398abbb90ef34f050a9c02d291cbf9e844e35b8c10c509f4cdb2d4",
+  "size": 13168490
 }
