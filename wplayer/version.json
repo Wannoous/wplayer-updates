@@ -1,8 +1,8 @@
 {
-  "versionCode": 38,
-  "versionName": "2.5",
-  "notes": "شيت الغرفة مش هيفتح فوق الدردشة وهي مفتوحة، العدّاد ما بقاش يعدّ الطرف اللي خرج ولا الرسالة المحفوظة، الطرف اللي يعمل bye بيتشال من الحضور فورًا، ورد hello بقى للمرسالة الحية بس",
-  "url": "https://github.com/Wannoous/wplayer-updates/raw/main/wplayer/W-Player.2.5.apk",
-  "sha256": "e2d99c7a678cbbcfeb441538a72145a2a9d9234651f9570760f8f62bbc1620c4",
-  "size": 13339355
+  "versionCode": 39,
+  "versionName": "2.6",
+  "notes": "دردشة الغرفة بشكل جديد (زي الموكاب) وبتتحدّث لحظيًا، اهتزاز عند وصول رسالة، إشعار 3 ثواني لما الطرف التاني يوقف أو يشغّل أو ينقل أو يغيّر السرعة، منع تكرار الرسائل، منع البينج-بونج في التحكم، والغرفة بقت على Firebase بدل MQTT",
+  "url": "https://github.com/Wannoous/wplayer-updates/raw/main/wplayer/W-Player.2.6.apk",
+  "sha256": "6338ab5bb701e59715428f81eb89bffaae6366675a30d91b938de75c9b18e17e",
+  "size": 13150330
 }
