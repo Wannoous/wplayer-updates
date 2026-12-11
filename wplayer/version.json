@@ -1,8 +1,8 @@
 {
-  "versionCode": 43,
-  "versionName": "2.9.1",
-  "notes": "إعادة بناء شاشة الدردشة: العنوان وحقل الكتابة ثابتين والرسائل وحدها بتتحرك",
-  "url": "https://github.com/Wannoous/wplayer-updates/raw/main/wplayer/W-Player.2.9.1.apk",
-  "sha256": "0e5c58b7ed398abbb90ef34f050a9c02d291cbf9e844e35b8c10c509f4cdb2d4",
-  "size": 13168490
+  "versionCode": 48,
+  "versionName": "1.4",
+  "notes": "الحلقة بقت تكمل من مكانها لما ترجع لها من قائمة التشغيل · تعزيز الصوت بقى أقوى (لحد +10 ديسيبل عند 200%) · إزالة قائمة التشخيص والسجلات · توسيط زر التشغيل العائم في شاشة المجلدات · عرض لوحة الاختصارات في الوضع الرأسي بقى 60%",
+  "url": "https://github.com/Wannoous/wplayer-updates/raw/main/wplayer/W-Player.1.4.apk",
+  "sha256": "fbbbcd08f65f2a5f44722acf6020c98feaa808ab5bc2568bcd881803c1496568",
+  "size": 13171522
 }
