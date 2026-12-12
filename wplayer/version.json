@@ -1,8 +1,8 @@
 {
-  "versionCode": 48,
-  "versionName": "1.4",
-  "notes": "الحلقة بقت تكمل من مكانها لما ترجع لها من قائمة التشغيل · تعزيز الصوت بقى أقوى (لحد +10 ديسيبل عند 200%) · إزالة قائمة التشخيص والسجلات · توسيط زر التشغيل العائم في شاشة المجلدات · عرض لوحة الاختصارات في الوضع الرأسي بقى 60%",
-  "url": "https://github.com/Wannoous/wplayer-updates/raw/main/wplayer/W-Player.1.4.apk",
-  "sha256": "fbbbcd08f65f2a5f44722acf6020c98feaa808ab5bc2568bcd881803c1496568",
-  "size": 13171522
+  "versionCode": 62,
+  "versionName": "1.5.2",
+  "notes": "حلقة الشحن بقت 16dp · الساعة بقت بأرقام إنجليزية 0-9 مع علامة «م» زي ما هي",
+  "url": "https://github.com/Wannoous/wplayer-updates/raw/main/wplayer/W-Player.1.5.2.apk",
+  "sha256": "c4e27f1ac6044be4d8ba8164d0f6c8ed3ca9065b464eab19831be73d2a572577",
+  "size": 13174066
 }
