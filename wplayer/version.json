@@ -1,8 +1,8 @@
 {
-  "versionCode": 70,
-  "versionName": "1.6.0",
-  "notes": "الإصدار 1.6.0",
-  "url": "https://github.com/Wannoous/wplayer-updates/raw/refs/heads/main/wplayer/W-Player.1.6.0.apk",
-  "sha256": "680c336b15f145dd5e3fc4f380344a6376f3306d1a6beecb6d88a0602459f681",
-  "size": 13199978
+  "versionName": "1.6.4",
+  "versionCode": 74,
+  "size": 13211790,
+  "sha256": "57c6a644ee88455d06b175bf2c0f5f0f019365766b05a138f7ee19b6459218be",
+  "notes": "الإصدار 1.6.4",
+  "url": "https://github.com/Wannoous/wplayer-updates/releases/download/v74/W-Player.1.6.4.apk"
 }
