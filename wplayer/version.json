@@ -1,8 +1,1 @@
-{
-  "versionName": "1.6.4",
-  "versionCode": 74,
-  "size": 13211790,
-  "sha256": "57c6a644ee88455d06b175bf2c0f5f0f019365766b05a138f7ee19b6459218be",
-  "notes": "الإصدار 1.6.4",
-  "url": "https://github.com/Wannoous/wplayer-updates/releases/download/v74/W-Player.1.6.4.apk"
-}
+{"versionName":"1.6.5","versionCode":75,"size":13255963,"sha256":"398a7568d081bdb1ea6023c7b30bd86f65b9d3ae8750cb94e34a0d73c83131e2","notes":"الإصدار 1.6.5: إصلاحات في قائمة التشغيل والفيديو المفتوح من تطبيق آخر والتحديث المنزّل، ودعم SubDL v2.","url":"https://github.com/Wannoous/wplayer-updates/releases/download/v75/W-Player.1.6.5.apk"}
